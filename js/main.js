@@ -99,8 +99,12 @@
   function updateActive() {
     if (!links.length) return;
     var y = window.scrollY + 120;
-    var idx = 0;
-    sections.forEach(function (s, i) { if (s && s.offsetTop <= y) idx = i; });
+    var idx = 0, best = -1;
+    sections.forEach(function (s, i) {
+      if (!s) return;
+      var top = s.getBoundingClientRect().top + window.scrollY;
+      if (top <= y && top > best) { best = top; idx = i; }
+    });
     if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) idx = sections.length - 1;
     links.forEach(function (l, i) { l.classList.toggle("active", i === idx); });
   }

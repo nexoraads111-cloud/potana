@@ -24,7 +24,6 @@
       <a href="#home" class="nav__link active" data-i18n="nav.home">Domov</a>
       <a href="#about" class="nav__link" data-i18n="nav.about">O nás</a>
       <a href="#services" class="nav__link" data-i18n="nav.services">Služby</a>
-      <a href="#fleet" class="nav__link" data-i18n="nav.fleet">Vozový park</a>
       <a href="#rules" class="nav__link" data-i18n="nav.rules">Prepravný poriadok</a>
       <a href="#contact" class="nav__link" data-i18n="nav.contact">Kontakt</a>
     </nav>
@@ -42,7 +41,7 @@
           <li><button data-lang="uk" role="menuitem"><span><img class="flag" src="assets/flags/ua.svg" alt="UA"></span> Українська</button></li>
         </ul>
       </div>
-      <a href="#contact" class="btn btn--primary btn--sm header__cta" data-i18n="cta.quote_short">Vyžiadať prepravu</a>
+      <a href="#contact" class="btn btn--primary btn--sm header__cta"><span data-i18n="cta.quote_short">Vyžiadať prepravu</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -51,36 +50,26 @@
 <main>
 <!-- ============ HERO ============ -->
 <section class="hero" id="home">
-  <div class="hero__bg"></div>
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__shape" aria-hidden="true"></div>
+
   <div class="container hero__inner">
     <div class="hero__content">
       <span class="pill">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
-        <span data-i18n="hero.badge">Medzinárodná preprava tovaru</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 6h12v10H2zM14 9h4.5l3.5 3.5V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+        <span data-i18n="hero.badge">Medzinárodná nákladná doprava</span>
       </span>
       <h1 class="hero__title">
-        <span data-i18n="hero.title1">Prepravíme všetko,</span><br>
-        <span class="accent" data-i18n="hero.title2">čo sa dá previezť</span>
+        <span data-i18n="hero.title1">Spoľahlivá medzinárodná preprava</span>
+        <span class="accent" data-i18n="hero.title2">vášho nákladu</span>
       </h1>
-      <p class="hero__text" data-i18n="hero.text">Ukrajina, Slovensko, Poľsko, Nemecko a Dánsko. Spoľahlivo, včas a s osobným prístupom – už 10 rokov prepravujeme aj uniformy pre políciu.</p>
+      <p class="hero__text" data-i18n="hero.text">Prepravíme všetko, čo sa dá previezť – Ukrajina, Slovensko, Poľsko, Nemecko a Dánsko – s dôrazom na spoľahlivosť, rýchlosť a kvalitu.</p>
       <div class="hero__buttons">
         <a href="#contact" class="btn btn--primary">
           <span data-i18n="cta.quote">Vyžiadať cenovú ponuku</span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="#services" class="btn btn--ghost" data-i18n="cta.services">Naše služby</a>
-      </div>
-      <div class="hero__countries" aria-label="Countries">
-        <span title="Ukrajina"><img class="flag" src="assets/flags/ua.svg" alt="UA"></span><span title="Slovensko"><img class="flag" src="assets/flags/sk.svg" alt="SK"></span><span title="Polska"><img class="flag" src="assets/flags/pl.svg" alt="PL"></span><span title="Deutschland"><img class="flag" src="assets/flags/de.svg" alt="DE"></span><span title="Danmark"><img class="flag" src="assets/flags/dk.svg" alt="DK"></span>
-      </div>
-    </div>
-    <div class="hero__visual">
-      <div class="hero__photo">
-        <img src="assets/img/van-toyota-proace.jpg" alt="Dodávka Toyota Proace s logom Tokana s.r.o." width="1100" height="1467">
-      </div>
-      <div class="hero__card">
-        <strong>10</strong>
-        <span data-i18n="hero.card">rokov prepravujeme uniformy pre políciu</span>
+        <a href="#services" class="btn btn--ghost btn--underline" data-i18n="cta.services">Naše služby</a>
       </div>
     </div>
   </div>
@@ -88,20 +77,60 @@
   <div class="container">
     <div class="features">
       <div class="feature">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
         <div><strong data-i18n="f1.t">Medzinárodná preprava</strong><span data-i18n="f1.d">UA · SK · PL · DE · DK</span></div>
       </div>
       <div class="feature">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
         <div><strong data-i18n="f2.t">Bezpečný náklad</strong><span data-i18n="f2.d">Starostlivo a zodpovedne</span></div>
       </div>
       <div class="feature">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
         <div><strong data-i18n="f3.t">Rýchle doručenie</strong><span data-i18n="f3.d">Dodržanie termínov</span></div>
       </div>
       <div class="feature">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="6" rx="1.6"/><rect x="17.5" y="13" width="4" height="6" rx="1.6"/><path d="M19.5 19c0 1.5-1.5 2.5-4 2.5H13"/></svg>
         <div><strong data-i18n="f4.t">Priamy kontakt</strong><span data-i18n="f4.d">SK · EN · UA</span></div>
+      </div>
+    </div>
+
+    <!-- Prepravný poriadok -->
+    <div class="rules" id="rules">
+      <a href="prepravny-poriadok.html?lang=sk" class="rules__media">
+        <img src="assets/img/van-toyota-proace.jpg" alt="Dodávka Toyota Proace s logom Tokana s.r.o.">
+      </a>
+      <div class="rules__content">
+        <h2 class="rules__title" data-i18n="rules.title">Prepravný poriadok</h2>
+        <p class="rules__text" data-i18n="rules.text">Prepravný poriadok upravuje podmienky medzinárodnej nákladnej dopravy, práva a povinnosti zmluvných strán, podmienky prepravy tovaru a zodpovednosť dopravcu.</p>
+        <div class="rules__btn">
+          <a href="prepravny-poriadok.html" class="rules__btn-main">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+            <span data-i18n="rules.view">Zobraziť prepravný poriadok (PDF)</span>
+          </a>
+          <a href="docs/prepravny-poriadok-tokana-sk.pdf" class="rules__btn-dl" download aria-label="PDF">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6h12v10H2zM14 9h4.5l3.5 3.5V16h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+        <div><strong data-i18n="stat.anything_n">Všetko</strong><span data-i18n="stat.anything">prevezieme, čo sa dá previezť</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.3c3.3-.6 6 1.8 6 5.7"/></svg>
+        <div><strong data-i18n="stat.langs_n">3 jazyky</strong><span>SK · EN · UA</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div><strong data-i18n="stat.countries_n">5 krajín</strong><span>UA · SK · PL · DE · DK</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+        <div><strong data-i18n="stat.years_n">10 rokov</strong><span data-i18n="stat.years">prepravujeme uniformy pre políciu</span></div>
       </div>
     </div>
   </div>
@@ -130,26 +159,6 @@
     </div>
   </div>
 
-  <div class="container">
-    <div class="stats">
-      <div class="stat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
-        <div><strong>10</strong><span data-i18n="stat.years">rokov skúseností s prepravou uniforiem</span></div>
-      </div>
-      <div class="stat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-        <div><strong>5</strong><span data-i18n="stat.countries">krajín, kam jazdíme</span></div>
-      </div>
-      <div class="stat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4z"/></svg>
-        <div><strong>3</strong><span data-i18n="stat.langs">jazyky komunikácie</span></div>
-      </div>
-      <div class="stat">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
-        <div><strong>∞</strong><span data-i18n="stat.anything">prevezieme všetko, čo sa dá previezť</span></div>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- ============ SERVICES ============ -->
@@ -221,31 +230,6 @@
         <img src="assets/img/truck-iveco-eurocargo.jpg" alt="Iveco Eurocargo" loading="lazy">
         <figcaption><strong>Iveco Eurocargo</strong><span data-i18n="fleet.truck">Nákladné auto so skriňou</span></figcaption>
       </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PREPRAVNY PORIADOK ============ -->
-<section class="section rules" id="rules">
-  <div class="container rules__inner">
-    <a href="prepravny-poriadok.html" class="rules__media">
-      <img src="assets/img/van-man-tge.jpg" alt="Dodávka MAN TGE – Tokana s.r.o." loading="lazy">
-    </a>
-    <div class="rules__content">
-      <span class="eyebrow" data-i18n="rules.eyebrow">Dokumenty</span>
-      <h2 class="section__title" data-i18n="rules.title">Prepravný poriadok</h2>
-      <p class="section__sub" data-i18n="rules.text">Prepravný poriadok upravuje podmienky cestnej nákladnej dopravy, práva a povinnosti zmluvných strán, podmienky prepravy tovaru a zodpovednosť dopravcu. Je zverejnený v súlade s § 4 zákona č. 56/2012 Z. z. o cestnej doprave.</p>
-      <div class="rules__buttons">
-        <a href="prepravny-poriadok.html" class="btn btn--primary">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
-          <span data-i18n="rules.view">Zobraziť prepravný poriadok</span>
-        </a>
-        <a href="docs/prepravny-poriadok-tokana-sk.pdf" class="btn btn--ghost" download>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-          <span data-i18n="rules.pdf">Stiahnuť PDF</span>
-        </a>
-      </div>
-      <p class="rules__date" data-i18n="rules.date">Platný a účinný od 10. 12. 2026</p>
     </div>
   </div>
 </section>

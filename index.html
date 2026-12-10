@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tokana s.r.o. – Preprava tovaru Ukrajina · Slovensko · Poľsko · Nemecko · Dánsko</title>
+  <meta name="description" content="Tokana s.r.o. – prepravíme všetko, čo sa dá previezť. Ukrajina, Slovensko, Poľsko, Nemecko, Dánsko. 10 rokov prepravujeme uniformy pre políciu.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo" aria-label="Tokana s.r.o.">
+      <img src="assets/img/tokana-logo-sm.png" alt="Tokana s.r.o. – Transportation and Logistics" width="200" height="45">
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav__link active" data-i18n="nav.home">Domov</a>
+      <a href="#about" class="nav__link" data-i18n="nav.about">O nás</a>
+      <a href="#services" class="nav__link" data-i18n="nav.services">Služby</a>
+      <a href="#fleet" class="nav__link" data-i18n="nav.fleet">Vozový park</a>
+      <a href="#contact" class="nav__link" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" id="lang">
+        <button class="lang__btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+          <img class="flag" id="langFlag" src="assets/flags/sk.svg" alt="">
+          <span id="langCode">SK</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="lang__menu" id="langMenu" role="menu">
+          <li><button data-lang="sk" role="menuitem"><span><img class="flag" src="assets/flags/sk.svg" alt="SK"></span> Slovenčina</button></li>
+          <li><button data-lang="en" role="menuitem"><span><img class="flag" src="assets/flags/gb.svg" alt="GB"></span> English</button></li>
+          <li><button data-lang="uk" role="menuitem"><span><img class="flag" src="assets/flags/ua.svg" alt="UA"></span> Українська</button></li>
+        </ul>
+      </div>
+      <a href="#contact" class="btn btn--primary btn--sm header__cta" data-i18n="cta.quote_short">Vyžiadať prepravu</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <span class="pill">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>
+        <span data-i18n="hero.badge">Medzinárodná preprava tovaru</span>
+      </span>
+      <h1 class="hero__title">
+        <span data-i18n="hero.title1">Prepravíme všetko,</span><br>
+        <span class="accent" data-i18n="hero.title2">čo sa dá previezť</span>
+      </h1>
+      <p class="hero__text" data-i18n="hero.text">Ukrajina, Slovensko, Poľsko, Nemecko a Dánsko. Spoľahlivo, včas a s osobným prístupom – už 10 rokov prepravujeme aj uniformy pre políciu.</p>
+      <div class="hero__buttons">
+        <a href="#contact" class="btn btn--primary">
+          <span data-i18n="cta.quote">Vyžiadať cenovú ponuku</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#services" class="btn btn--ghost" data-i18n="cta.services">Naše služby</a>
+      </div>
+      <div class="hero__countries" aria-label="Countries">
+        <span title="Ukrajina"><img class="flag" src="assets/flags/ua.svg" alt="UA"></span><span title="Slovensko"><img class="flag" src="assets/flags/sk.svg" alt="SK"></span><span title="Polska"><img class="flag" src="assets/flags/pl.svg" alt="PL"></span><span title="Deutschland"><img class="flag" src="assets/flags/de.svg" alt="DE"></span><span title="Danmark"><img class="flag" src="assets/flags/dk.svg" alt="DK"></span>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__photo">
+        <img src="assets/img/van-toyota-proace.jpg" alt="Dodávka Toyota Proace s logom Tokana s.r.o." width="1100" height="1467">
+      </div>
+      <div class="hero__card">
+        <strong>10</strong>
+        <span data-i18n="hero.card">rokov prepravujeme uniformy pre políciu</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="features">
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+        <div><strong data-i18n="f1.t">Medzinárodná preprava</strong><span data-i18n="f1.d">UA · SK · PL · DE · DK</span></div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+        <div><strong data-i18n="f2.t">Bezpečný náklad</strong><span data-i18n="f2.d">Starostlivo a zodpovedne</span></div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        <div><strong data-i18n="f3.t">Rýchle doručenie</strong><span data-i18n="f3.d">Dodržanie termínov</span></div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg>
+        <div><strong data-i18n="f4.t">Priamy kontakt</strong><span data-i18n="f4.d">SK · EN · UA</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="container about__inner">
+    <div class="about__media">
+      <img src="assets/img/van-man-tge.jpg" alt="Dodávka MAN TGE – Tokana s.r.o." loading="lazy">
+      <div class="about__badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/></svg>
+        <span data-i18n="about.badge">Dôvera polície už 10 rokov</span>
+      </div>
+    </div>
+    <div class="about__content">
+      <span class="eyebrow" data-i18n="about.eyebrow">O nás</span>
+      <h2 class="section__title" data-i18n="about.title">Tokana s.r.o. – doprava, na ktorú sa dá spoľahnúť</h2>
+      <p data-i18n="about.p1">Sme slovenská dopravná spoločnosť so sídlom v Liptovskej Porúbke. Prepravujeme všetko, čo sa dá previezť – od jednotlivých zásielok až po celé nákladné auto.</p>
+      <p data-i18n="about.p2">Už 10 rokov zabezpečujeme prepravu uniforiem pre políciu. Táto dlhodobá spolupráca je pre nás najlepším dôkazom spoľahlivosti, presnosti a dôvery.</p>
+      <ul class="checklist">
+        <li data-i18n="about.l1">Pravidelné trasy Ukrajina – Slovensko – Poľsko – Nemecko – Dánsko</li>
+        <li data-i18n="about.l2">Vlastné dodávky aj nákladné autá</li>
+        <li data-i18n="about.l3">Komunikácia po slovensky, anglicky a ukrajinsky</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+        <div><strong>10</strong><span data-i18n="stat.years">rokov skúseností s prepravou uniforiem</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div><strong>5</strong><span data-i18n="stat.countries">krajín, kam jazdíme</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H9l-5 4z"/></svg>
+        <div><strong>3</strong><span data-i18n="stat.langs">jazyky komunikácie</span></div>
+      </div>
+      <div class="stat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+        <div><strong>∞</strong><span data-i18n="stat.anything">prevezieme všetko, čo sa dá previezť</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow" data-i18n="services.eyebrow">Služby</span>
+      <h2 class="section__title" data-i18n="services.title">Čo pre vás prevezieme</h2>
+      <p class="section__sub" data-i18n="services.sub">Jedna zásielka alebo pravidelná linka – nájdeme vhodné vozidlo aj trasu.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div>
+        <h3 data-i18n="s1.t">Preprava dodávkou</h3>
+        <p data-i18n="s1.d">Rýchla a flexibilná preprava menších nákladov a expresných zásielok dodávkami MAN TGE a Toyota Proace.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 6h13v10H2zM15 9h4l3 3.5V16h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="18" cy="17.5" r="1.8"/></svg></div>
+        <h3 data-i18n="s2.t">Preprava nákladným autom</h3>
+        <p data-i18n="s2.d">Väčšie a ťažšie náklady prevezieme nákladnými autami DAF LF a Iveco Eurocargo so skriňovou nadstavbou.</p>
+      </article>
+      <article class="card card--highlight">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <h3 data-i18n="s3.t">Uniformy pre políciu</h3>
+        <p data-i18n="s3.d">Už 10 rokov spoľahlivo prepravujeme uniformy pre políciu – s dôrazom na bezpečnosť, presnosť a diskrétnosť.</p>
+      </article>
+      <article class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
+        <h3 data-i18n="s4.t">Tovar, nábytok, materiál</h3>
+        <p data-i18n="s4.d">Paletový tovar, balíky, nábytok, stavebný materiál, osobné veci pri sťahovaní – prevezieme všetko, čo sa dá previezť.</p>
+      </article>
+    </div>
+
+    <div class="routes">
+      <h3 class="routes__title" data-i18n="routes.title">Krajiny, kam jazdíme</h3>
+      <div class="routes__list">
+        <div class="route"><span class="route__flag"><img class="flag" src="assets/flags/ua.svg" alt="UA"></span><span data-i18n="c.ua">Ukrajina</span></div>
+        <div class="route"><span class="route__flag"><img class="flag" src="assets/flags/sk.svg" alt="SK"></span><span data-i18n="c.sk">Slovensko</span></div>
+        <div class="route"><span class="route__flag"><img class="flag" src="assets/flags/pl.svg" alt="PL"></span><span data-i18n="c.pl">Poľsko</span></div>
+        <div class="route"><span class="route__flag"><img class="flag" src="assets/flags/de.svg" alt="DE"></span><span data-i18n="c.de">Nemecko</span></div>
+        <div class="route"><span class="route__flag"><img class="flag" src="assets/flags/dk.svg" alt="DK"></span><span data-i18n="c.dk">Dánsko</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FLEET ============ -->
+<section class="section fleet" id="fleet">
+  <div class="container">
+    <div class="section__head">
+      <span class="eyebrow" data-i18n="fleet.eyebrow">Vozový park</span>
+      <h2 class="section__title" data-i18n="fleet.title">Naše vozidlá</h2>
+      <p class="section__sub" data-i18n="fleet.sub">Dodávky pre rýchle zásielky a nákladné autá pre väčšie náklady. Kliknite na fotografiu pre zväčšenie.</p>
+    </div>
+    <div class="gallery">
+      <figure class="gallery__item" data-full="assets/img/van-toyota-proace.jpg">
+        <img src="assets/img/van-toyota-proace.jpg" alt="Toyota Proace" loading="lazy">
+        <figcaption><strong>Toyota Proace</strong><span data-i18n="fleet.van">Dodávka</span></figcaption>
+      </figure>
+      <figure class="gallery__item" data-full="assets/img/van-man-tge.jpg">
+        <img src="assets/img/van-man-tge.jpg" alt="MAN TGE" loading="lazy">
+        <figcaption><strong>MAN TGE</strong><span data-i18n="fleet.van">Dodávka</span></figcaption>
+      </figure>
+      <figure class="gallery__item" data-full="assets/img/truck-daf-lf.jpg">
+        <img src="assets/img/truck-daf-lf.jpg" alt="DAF LF" loading="lazy">
+        <figcaption><strong>DAF LF</strong><span data-i18n="fleet.truck">Nákladné auto so skriňou</span></figcaption>
+      </figure>
+      <figure class="gallery__item" data-full="assets/img/truck-iveco-eurocargo.jpg">
+        <img src="assets/img/truck-iveco-eurocargo.jpg" alt="Iveco Eurocargo" loading="lazy">
+        <figcaption><strong>Iveco Eurocargo</strong><span data-i18n="fleet.truck">Nákladné auto so skriňou</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="container contact__inner">
+    <div class="contact__info">
+      <span class="eyebrow" data-i18n="contact.eyebrow">Kontakt</span>
+      <h2 class="section__title" data-i18n="contact.title">Potrebujete niečo previezť?</h2>
+      <p class="section__sub" data-i18n="contact.sub">Zavolajte, napíšte e-mail alebo vyplňte formulár – ozveme sa vám s ponukou.</p>
+
+      <ul class="contact__list">
+        <li>
+          <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+          <div><small data-i18n="contact.phone">Telefón</small><a href="tel:+421915080451">+421 915 080 451</a></div>
+        </li>
+        <li>
+          <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div><small>E-mail</small><a href="mailto:tokana2024@gmail.com">tokana2024@gmail.com</a></div>
+        </li>
+        <li>
+          <span class="contact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+          <div><small data-i18n="contact.address">Adresa</small><a href="https://www.google.com/maps/search/?api=1&query=Liptovsk%C3%A1+Por%C3%BAbka+136,+033+01+Liptovsk%C3%A1+Por%C3%BAbka" target="_blank" rel="noopener">Liptovská Porúbka 136<br>033 01 Liptovská Porúbka</a></div>
+        </li>
+      </ul>
+
+      <div class="company">
+        <h4>Tokana s.r.o.</h4>
+        <dl>
+          <dt>IČO</dt><dd>56098928</dd>
+          <dt>DIČ</dt><dd>2122210233</dd>
+          <dt>IČ DPH</dt><dd>SK2122210233</dd>
+        </dl>
+      </div>
+    </div>
+
+    <form class="form" id="quoteForm" novalidate>
+      <h3 data-i18n="form.title">Dopyt na prepravu</h3>
+      <div class="form__row">
+        <label><span data-i18n="form.name">Meno / Firma</span>
+          <input type="text" name="name" required autocomplete="name"></label>
+        <label><span data-i18n="form.phone">Telefón</span>
+          <input type="tel" name="phone" autocomplete="tel"></label>
+      </div>
+      <label><span>E-mail</span>
+        <input type="email" name="email" required autocomplete="email"></label>
+      <div class="form__row">
+        <label><span data-i18n="form.from">Odkiaľ</span>
+          <input type="text" name="from" data-i18n-placeholder="form.from_ph" placeholder="napr. Liptovský Mikuláš"></label>
+        <label><span data-i18n="form.to">Kam</span>
+          <input type="text" name="to" data-i18n-placeholder="form.to_ph" placeholder="napr. Kyjev"></label>
+      </div>
+      <label><span data-i18n="form.message">Čo potrebujete previezť?</span>
+        <textarea name="message" rows="4" required data-i18n-placeholder="form.message_ph" placeholder="Druh tovaru, rozmery, hmotnosť, termín…"></textarea></label>
+      <button type="submit" class="btn btn--primary btn--block">
+        <span data-i18n="form.send">Odoslať dopyt</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p class="form__note" id="formNote" data-i18n="form.note">Po kliknutí sa otvorí váš e-mailový program s predvyplnenou správou.</p>
+    </form>
+  </div>
+
+  <div class="container">
+    <div class="map">
+      <iframe title="Mapa – Liptovská Porúbka 136" src="https://maps.google.com/maps?q=Liptovsk%C3%A1%20Por%C3%BAbka%20136%2C%20033%2001&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#home" class="logo"><img src="assets/img/tokana-logo-sm.png" alt="Tokana s.r.o." width="180" height="40"></a>
+      <p data-i18n="footer.text">Prepravíme všetko, čo sa dá previezť. Ukrajina · Slovensko · Poľsko · Nemecko · Dánsko.</p>
+    </div>
+    <div>
+      <h4 data-i18n="footer.nav">Navigácia</h4>
+      <a href="#about" data-i18n="nav.about">O nás</a>
+      <a href="#services" data-i18n="nav.services">Služby</a>
+      <a href="#fleet" data-i18n="nav.fleet">Vozový park</a>
+      <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+    </div>
+    <div>
+      <h4 data-i18n="footer.contact">Kontakt</h4>
+      <a href="tel:+421915080451">+421 915 080 451</a>
+      <a href="mailto:tokana2024@gmail.com">tokana2024@gmail.com</a>
+      <span>Liptovská Porúbka 136, 033 01</span>
+    </div>
+    <div>
+      <h4 data-i18n="footer.company">Firemné údaje</h4>
+      <span>IČO: 56098928</span>
+      <span>DIČ: 2122210233</span>
+      <span>IČ DPH: SK2122210233</span>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© <span id="year">2026</span> Tokana s.r.o. <span data-i18n="footer.rights">Všetky práva vyhradené.</span></span>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox__close" id="lbClose" aria-label="Close">×</button>
+  <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="Next">›</button>
+  <p class="lightbox__caption" id="lbCap"></p>
+</div>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

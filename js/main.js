@@ -14,7 +14,7 @@
     if (!T[lang]) lang = "sk";
     current = lang;
     document.documentElement.lang = lang;
-    document.title = t("meta.title");
+    document.title = t(document.body.getAttribute("data-title-key") || "meta.title");
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = t(el.getAttribute("data-i18n"));
@@ -23,6 +23,10 @@
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
       var v = t(el.getAttribute("data-i18n-placeholder"));
       if (v) el.setAttribute("placeholder", v);
+    });
+
+    document.querySelectorAll("[data-lang-block]").forEach(function (el) {
+      el.hidden = el.getAttribute("data-lang-block") !== lang;
     });
 
     document.getElementById("langCode").textContent = LANGS[lang].code;
@@ -90,9 +94,10 @@
   });
 
   /* Active nav link on scroll */
-  var links = Array.prototype.slice.call(document.querySelectorAll(".nav__link"));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav__link[href^="#"]'));
   var sections = links.map(function (l) { return document.querySelector(l.getAttribute("href")); });
   function updateActive() {
+    if (!links.length) return;
     var y = window.scrollY + 120;
     var idx = 0;
     sections.forEach(function (s, i) { if (s && s.offsetTop <= y) idx = i; });
@@ -116,6 +121,7 @@
   /* ---------- Gallery lightbox ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll(".gallery__item"));
   var lb = document.getElementById("lightbox");
+  if (lb) {
   var lbImg = document.getElementById("lbImg");
   var lbCap = document.getElementById("lbCap");
   var lbIndex = 0;
@@ -146,11 +152,12 @@
     if (e.key === "ArrowLeft") showLb(lbIndex - 1);
     if (e.key === "ArrowRight") showLb(lbIndex + 1);
   });
+  }
 
   /* ---------- Quote form (mailto) ---------- */
   var form = document.getElementById("quoteForm");
   var note = document.getElementById("formNote");
-  form.addEventListener("submit", function (e) {
+  if (form) form.addEventListener("submit", function (e) {
     e.preventDefault();
     var f = form.elements;
     var name = f.name.value.trim();

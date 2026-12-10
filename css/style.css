@@ -207,6 +207,47 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 .footer__inner a:hover { color: #fff; }
 .footer__bottom { margin-top: 48px; padding: 22px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: .86rem; text-align: center; }
 
+/* Prepravný poriadok – section on home page */
+.rules__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.rules__media { display: block; border-radius: 22px; overflow: hidden; aspect-ratio: 16/11; box-shadow: var(--shadow); border: 1px solid var(--border); position: relative; }
+.rules__media img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; transition: transform .6s; }
+.rules__media:hover img { transform: scale(1.05); }
+.rules__buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.rules__date { margin-top: 16px; color: var(--muted); font-size: .9rem; }
+
+/* Document page */
+.page-doc .header { background: rgba(7, 13, 26, .92); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--border); }
+.doc { padding: 120px 0 80px; background: radial-gradient(800px 400px at 80% 0%, rgba(31,111,255,.18), transparent 60%); }
+.doc__inner { max-width: 900px; }
+.doc__head { margin-bottom: 36px; }
+.doc__back { display: block; width: fit-content; color: var(--muted); font-size: .92rem; margin-bottom: 22px; }
+.doc__back:hover { color: #fff; }
+.doc__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; align-items: center; }
+.doc__notice { margin-top: 16px; font-size: .88rem; color: var(--muted); }
+.doc__body { background: #fbfcfe; color: #17202f; border-radius: 20px; padding: 48px 54px; box-shadow: var(--shadow); line-height: 1.65; }
+.doc__body h2 { font-size: 1.12rem; margin: 30px 0 10px; color: #0b2a66; }
+.doc__body ol { padding-left: 22px; display: grid; gap: 8px; }
+.doc__body ul { padding-left: 20px; margin-top: 6px; display: grid; gap: 4px; list-style: disc; }
+.doc__body li::marker { color: #1f6fff; font-weight: 600; }
+.doc__meta { padding: 18px 22px; border-radius: 12px; background: #eef3fb; border-left: 4px solid #1f6fff; font-size: .95rem; }
+.doc__sign { margin-top: 36px; }
+.print-only { display: none; }
+@media (max-width: 900px) { .rules__inner { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 560px) { .doc__body { padding: 28px 20px; } }
+
+@media print {
+  @page { size: A4; margin: 18mm 16mm; }
+  body { background: #fff; color: #000; }
+  .header, .footer, .doc__head, .lightbox { display: none !important; }
+  .doc { padding: 0; background: none; }
+  .doc__inner { width: 100%; max-width: none; }
+  .doc__body { box-shadow: none; padding: 0; border-radius: 0; background: #fff; color: #000; font-size: 10.5pt; }
+  .doc__body h2 { break-after: avoid; color: #000; }
+  .doc__body li { break-inside: avoid; }
+  .print-only { display: block; font-size: 18pt; margin-bottom: 14px; }
+  .doc__meta { background: #f3f5f9; }
+}
+
 /* Lightbox */
 .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(3,6,14,.94); display: flex; align-items: center; justify-content: center; flex-direction: column; opacity: 0; visibility: hidden; transition: .25s; padding: 20px; }
 .lightbox.open { opacity: 1; visibility: visible; }
@@ -232,7 +273,7 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
   .stat:nth-child(n+3) { border-top: 1px solid var(--border); }
   .footer__inner { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 900px) {
+@media (max-width: 1180px) {
   .header__cta { display: none; }
   .burger { display: flex; }
   .nav { position: fixed; top: 76px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 10px 20px 24px; background: rgba(7,13,26,.97); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); transform: translateY(-120%); transition: transform .3s; z-index: -1; }
@@ -240,6 +281,8 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
   .nav__link { padding: 14px 0; border-bottom: 1px solid var(--border); }
   .nav__link::after { display: none; }
   .header { background: rgba(7,13,26,.92); backdrop-filter: blur(12px); }
+}
+@media (max-width: 900px) {
   .hero { padding-top: 110px; }
   .hero__inner, .about__inner, .contact__inner { grid-template-columns: 1fr; gap: 40px; }
   .hero__visual { max-width: 480px; margin: 0 auto; width: 100%; }

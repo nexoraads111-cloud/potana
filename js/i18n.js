@@ -1,6 +1,7 @@
 /* Translations: Slovak (sk), English (en), Ukrainian (uk) */
 window.TRANSLATIONS = {
   sk: {
+    "logo.sub": "Medzinárodná nákladná doprava",
     "stat.years_n": "10 rokov",
     "stat.countries_n": "5 krajín",
     "stat.langs_n": "3 jazyky",
@@ -101,6 +102,7 @@ window.TRANSLATIONS = {
   },
 
   en: {
+    "logo.sub": "International freight transport",
     "stat.years_n": "10 years",
     "stat.countries_n": "5 countries",
     "stat.langs_n": "3 languages",
@@ -201,6 +203,7 @@ window.TRANSLATIONS = {
   },
 
   uk: {
+    "logo.sub": "Міжнародні вантажні перевезення",
     "stat.years_n": "10 років",
     "stat.countries_n": "5 країн",
     "stat.langs_n": "3 мови",
